@@ -1,0 +1,58 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/333wyt/simulation/modelsim
+T_opt
+!s110 1741164085
+V`I<S`Ej]M;k2^;kKG0A<c1
+04 10 4 work adder_test fast 0
+=1-285471dcb367-67c80e35-240-3c7c
+o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+OL;O;10.4;61
+vadder
+Z0 !s110 1741164023
+!i10b 1
+!s100 UFXoW3nWdM3<5QQVQ=j9A3
+IH_YK]Gc4>GAR4TE[<cA;e0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/adder/adder_modelsim
+w1741163371
+8D:/adder/adder.v
+FD:/adder/adder.v
+L0 1
+Z3 OL;L;10.4;61
+r1
+!s85 0
+31
+!s108 1741164023.108000
+!s107 D:/adder/adder.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/adder/adder.v|
+!i113 0
+Z4 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vadder_test
+R0
+!i10b 1
+!s100 l9S:lbiJ^^1WgKgBJe2XZ0
+I6Kj[58BSTWbP6eU7enf7D3
+R1
+R2
+w1741163591
+8D:/adder/adder_test.v
+FD:/adder/adder_test.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1741164023.013000
+!s107 D:/adder/adder_test.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/adder/adder_test.v|
+!i113 0
+R4

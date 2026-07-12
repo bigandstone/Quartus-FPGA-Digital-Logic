@@ -1,0 +1,25 @@
+# Quartus build output
+output_files/
+incremental_db/
+db/
+
+# Simulation files
+simulation/
+*.wlf
+*.vsim
+*.sdo
+*.vo
+*.sdf
+
+# IDE workspace
+*.qws
+
+# Backup
+*.bak
+
+# Greybox
+greybox_tmp/
+
+# Temporary
+*~
+*.swp
